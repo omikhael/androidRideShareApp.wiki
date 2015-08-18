@@ -1,1 +1,1 @@
-[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen1.png|width=100px]]
+[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen1.png|width=200px]]
