@@ -16,7 +16,7 @@
 * Option of login from facebook,google etc
 
 ### Create Account 
-[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen2.png|width=300px]]
+[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen3.png|width=300px]]
 **Fields:**
 * First Name
 * Last Name
