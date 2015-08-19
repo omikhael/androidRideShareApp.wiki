@@ -17,6 +17,7 @@
 
 ### Create Account 
 [[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen3.png|width=300px]]
+
 **Fields:**
 * First Name
 * Last Name
@@ -26,5 +27,6 @@
 * Email
 ### Navigational
 [[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen4.png|width=300px]]
+
 * Swiping brings this menu or clicking the button at the top
 * **Excursions** will be a feature added later
