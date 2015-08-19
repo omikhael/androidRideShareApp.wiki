@@ -22,7 +22,7 @@
 * First Name
 * Last Name
 * User Name
-* Password <-do not send as plain text!!!
+* Password (do not send as plain text!)
 * Phone Number
 * Email
 ### Navigational
@@ -30,3 +30,13 @@
 
 * Swiping brings this menu or clicking the button at the top
 * **Excursions** will be a feature added later
+
+### Navigational
+[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen5.png|width=300px]]
+**Fields:**
+* Origin
+* Destination
+* Depart Date (default: today)
+* Arrival Date (default: same as Depart date, but not the same time)
+* Pick Up location
+* Dropoff location
