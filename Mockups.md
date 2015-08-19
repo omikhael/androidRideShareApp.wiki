@@ -24,4 +24,7 @@
 * Password <-do not send as plain text!!!
 * Phone Number
 * Email
-
+### Navigational
+[[https://github.com/omikhael/androidRideShareApp/raw/master/imageswiki/ONUScreen4.png|width=300px]]
+* Swiping brings this menu or clicking the button at the top
+* **Excursions** will be a feature added later
